@@ -1,5 +1,5 @@
 [project]
-name = "pdf-tools-mcp"
+name = "iflow-mcp_danielkennedy1_pdf-tools-mcp"
 version = "0.3.0"
 description = "Add your description here"
 readme = "README.md"
@@ -11,6 +11,9 @@ dependencies = [
     "pymupdf>=1.25.5",
     "requests>=2.32.3",
 ]
+
+[project.scripts]
+pdf-tools = "src.main:main"
 
 [tool.commitizen]
 name = "cz_conventional_commits"

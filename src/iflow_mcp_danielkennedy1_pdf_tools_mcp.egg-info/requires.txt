@@ -1,0 +1,5 @@
+aiofiles>=24.1.0
+aiohttp>=3.11.16
+mcp
+pymupdf>=1.25.5
+requests>=2.32.3

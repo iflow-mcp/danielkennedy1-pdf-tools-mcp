@@ -1,0 +1,2 @@
+[console_scripts]
+pdf-tools = src.main:main
